@@ -9,7 +9,7 @@ A permission lock for Claude Desktop, Cursor, and MCP clients that stops AI agen
 - **Works 100% Offline ($0/Month):** Includes air-gapped local setup instructions with no cloud proxy or monthly fee.
 
 ## Get AgentAirlock MCP (One-Time Purchase)
-- **Builder ($39) | Commercial / Multi-Seat ($99):** https://gumroad.com
+- **Builder ($39) | Commercial / Multi-Seat ($99):** https://https://gumroad.com
 - **Support:** hello@launchhourstudios.com
 
 Includes pre-compiled airlock server, drop-in `mcp.json` manifest, offline setup guide, and `SHA256SUMS.txt` integrity verification.
