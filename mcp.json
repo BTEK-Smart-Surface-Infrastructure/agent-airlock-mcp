@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agent-airlock": {
+      "command": "python",
+      "args": ["bin/__main__.pyc"]
+    }
+  }
+}
